@@ -334,7 +334,7 @@ int main()
             // SFML 3: Keyboard::Enter -> Keyboard::Key::Enter
             if (Keyboard::isKeyPressed(Keyboard::Key::Enter))
             {
-                cout << "==================" << endl;
+                cout << "All Possible Solutions for equation " << expression << " are below:" << endl;
                 ans = solve(expression);
                 for (auto x : ans)
                 {

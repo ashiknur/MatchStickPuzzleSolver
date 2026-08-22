@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MatchStickPuzzleSolver/MatchStickPuzzleSolver.vcxproj" />
+  <Project Path="MatchStickPuzzleSolver/MatchStickPuzzleSolver.vcxproj" Id="b1a895fb-d989-46d5-8c3a-a2a2b824fc1e" />
+  <Project Path="MatchStickPuzzleSolver/Setup1.vdproj" Type="Installer" />
 </Solution>
